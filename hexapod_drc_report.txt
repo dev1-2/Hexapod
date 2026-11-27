@@ -1,0 +1,1525 @@
+** Drc report for hexapod.kicad_pcb **
+** Created on 2026-11-26T23:52:00+0100 **
+
+** Found 212 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 186.6025 mm): Segment on Edge.Cuts
+    @(92.1400 mm, 186.9600 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 186.6025 mm): Segment on Edge.Cuts
+    @(107.8600 mm, 186.9600 mm): Segment of J1 on F.Silkscreen
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(140.0000 mm, 60.0000 mm): Footprint MH14
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(166.0000 mm, 109.0000 mm): Footprint MH7
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(60.0000 mm, 60.0000 mm): Footprint MH13
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(34.0000 mm, 91.0000 mm): Footprint MH5
+[lib_footprint_mismatch]: Footprint 'Fuse_Littelfuse-NANO2-451_453' does not match copy in library 'Fuse'.
+    Local override; warning
+    @(46.1920 mm, 127.6020 mm): Footprint F2
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(140.7940 mm, 47.3420 mm): Footprint MH3
+[lib_footprint_mismatch]: Footprint 'SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm' does not match copy in library 'Connector_Wire'.
+    Local override; warning
+    @(39.6100 mm, 131.4020 mm): Footprint J2
+[lib_footprint_mismatch]: Footprint 'SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm' does not match copy in library 'Connector_Wire'.
+    Local override; warning
+    @(158.4570 mm, 133.7500 mm): Footprint J5
+[lib_footprint_mismatch]: Footprint 'CP_Radial_D10.0mm_P5.00mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(103.5300 mm, 140.3460 mm): Footprint C11
+[lib_footprint_mismatch]: Footprint 'Fuse_Littelfuse-NANO2-451_453' does not match copy in library 'Fuse'.
+    Local override; warning
+    @(43.9420 mm, 123.7050 mm): Footprint F3
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(125.2060 mm, 161.6580 mm): Footprint MH11
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(59.2060 mm, 47.3420 mm): Footprint MH2
+[lib_footprint_mismatch]: Footprint 'SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm' does not match copy in library 'Connector_Wire'.
+    Local override; warning
+    @(80.0710 mm, 112.4530 mm): Footprint J6
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(34.0000 mm, 109.0000 mm): Footprint MH6
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(60.0000 mm, 140.0000 mm): Footprint MH15
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(140.7940 mm, 152.6580 mm): Footprint MH12
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(125.2060 mm, 38.3420 mm): Footprint MH4
+[lib_footprint_mismatch]: Footprint 'SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm' does not match copy in library 'Connector_Wire'.
+    Local override; warning
+    @(37.3600 mm, 127.5050 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm' does not match copy in library 'Connector_Wire'.
+    Local override; warning
+    @(101.0000 mm, 134.0000 mm): Footprint J7
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(74.7940 mm, 38.3420 mm): Footprint MH1
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(166.0000 mm, 91.0000 mm): Footprint MH8
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(140.0000 mm, 140.0000 mm): Footprint MH16
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(74.7940 mm, 161.6580 mm): Footprint MH10
+[lib_footprint_mismatch]: Footprint 'SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm' does not match copy in library 'Connector_Wire'.
+    Local override; warning
+    @(35.1100 mm, 123.6080 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'Fuse_Littelfuse-NANO2-451_453' does not match copy in library 'Fuse'.
+    Local override; warning
+    @(41.6920 mm, 119.8080 mm): Footprint F4
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'.
+    Local override; warning
+    @(59.2060 mm, 152.6580 mm): Footprint MH9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.5000 mm, 124.0700 mm): Reference field of R26
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(141.9100 mm, 106.4500 mm): Reference field of C38
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(47.4420 mm, 129.7671 mm): Reference field of F2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(49.5466 mm, 145.8720 mm): Reference field of C4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.4019 mm, 135.3096 mm): Reference field of J2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.5000 mm, 126.0700 mm): Reference field of R36
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.5000 mm, 77.0700 mm): Reference field of R30
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(83.0000 mm, 82.5700 mm): Reference field of R7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.4516 mm, 152.8550 mm): Reference field of R4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.5000 mm, 122.0700 mm): Reference field of R25
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.5000 mm, 126.0700 mm): Reference field of R27
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(77.3700 mm, 121.0000 mm): Reference field of C7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(126.5409 mm, 66.9300 mm): Reference field of C37
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.2100 mm, 108.7500 mm): Reference field of C32
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.5000 mm, 75.0700 mm): Reference field of R20
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(70.5000 mm, 100.5000 mm): Reference field of D3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(128.6824 mm, 67.8205 mm): Reference field of C31
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.4516 mm, 144.7720 mm): Reference field of R1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(40.4436 mm, 151.7050 mm): Reference field of R3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(118.5000 mm, 116.0700 mm): Reference field of R13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.5000 mm, 124.0700 mm): Reference field of R35
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(68.5000 mm, 98.5700 mm): Reference field of R24
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(83.0000 mm, 84.5700 mm): Reference field of C5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(129.0000 mm, 94.5700 mm): Reference field of R33
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.5000 mm, 75.0700 mm): Reference field of R29
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.5000 mm, 77.0700 mm): Reference field of R21
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(107.8000 mm, 163.5000 mm): Reference field of Q1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(129.0000 mm, 92.5700 mm): Reference field of R32
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(68.5000 mm, 96.5700 mm): Reference field of R23
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.5000 mm, 105.0700 mm): Reference field of R17
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(93.5000 mm, 105.0700 mm): Reference field of R15
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.1517 mm, 69.0248 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.1717 mm, 69.0594 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.1917 mm, 69.0941 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.2117 mm, 69.1287 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.2317 mm, 69.1634 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.2517 mm, 69.1980 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.2717 mm, 69.2326 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.2917 mm, 69.2673 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.1317 mm, 68.9901 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(66.7710 mm, 70.4455 mm): Circle of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.0062 mm, 72.0186 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.0219 mm, 72.0558 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.0384 mm, 72.0924 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.0541 mm, 72.1295 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.0715 mm, 72.1657 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.0880 mm, 72.2023 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+    @(63.1063 mm, 72.2380 mm): Segment of C28 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+    @(63.1237 mm, 72.2741 mm): Segment of C28 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(62.9609 mm, 71.9062 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(62.9757 mm, 71.9438 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(62.9905 mm, 71.9815 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(62.9470 mm, 71.8681 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.3117 mm, 69.3019 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.2376 mm, 72.4855 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.1985 mm, 72.4157 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.2176 mm, 72.4508 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(63.1793 mm, 72.3805 mm): Segment of C28 on F.Silkscreen
+    @(70.2549 mm, 68.7800 mm): Reference field of C34
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(83.0000 mm, 82.5700 mm): Reference field of R7
+    @(82.7627 mm, 82.5225 mm): Segment of R6 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(82.7627 mm, 84.5225 mm): Segment of R7 on F.Silkscreen
+    @(83.0000 mm, 84.5700 mm): Reference field of C5
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(80.5000 mm, 75.0700 mm): Reference field of R20
+    @(80.2627 mm, 75.0225 mm): Segment of R19 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(80.5000 mm, 77.0700 mm): Reference field of R21
+    @(80.2627 mm, 77.0225 mm): Segment of R20 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(128.6824 mm, 67.8205 mm): Reference field of C31
+    @(128.5755 mm, 68.9260 mm): Segment of C37 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(126.5409 mm, 66.9300 mm): Reference field of C37
+    @(124.0689 mm, 65.7109 mm): Segment of J21 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(126.5409 mm, 66.9300 mm): Reference field of C37
+    @(126.4591 mm, 67.0909 mm): Segment of J21 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(40.2611 mm, 152.0842 mm): Segment of R4 on F.Silkscreen
+    @(40.4436 mm, 151.7050 mm): Reference field of R3
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(49.5466 mm, 145.8720 mm): Reference field of C4
+    @(49.5281 mm, 146.7342 mm): Segment of R2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(91.0190 mm, 143.5545 mm): Circle of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(36.4596 mm, 154.0050 mm): Reference field of R5
+    @(35.8141 mm, 154.0661 mm): Segment of J31 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(38.2691 mm, 153.2342 mm): Segment of R5 on F.Silkscreen
+    @(38.4516 mm, 152.8550 mm): Reference field of R4
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(45.1920 mm, 125.8701 mm): Reference field of F3
+    @(46.5167 mm, 125.7344 mm): Segment of F2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(51.2970 mm, 145.0237 mm): Segment of C4 on F.Silkscreen
+    @(51.4516 mm, 144.7720 mm): Reference field of R1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(93.5000 mm, 105.0700 mm): Reference field of R15
+    @(93.2627 mm, 105.0225 mm): Segment of R14 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(119.5000 mm, 126.0700 mm): Reference field of R36
+    @(119.2627 mm, 126.0225 mm): Segment of R35 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(119.5000 mm, 124.0700 mm): Reference field of R35
+    @(119.2627 mm, 124.0225 mm): Segment of R34 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(125.0000 mm, 121.0600 mm): Segment of Q5 on F.Silkscreen
+    @(125.0000 mm, 121.5000 mm): Reference field of D2
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(125.0000 mm, 121.5000 mm): Reference field of D2
+    @(125.0000 mm, 121.0600 mm): Segment of Q5 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(123.0000 mm, 97.3850 mm): Segment of U11 on F.Silkscreen
+    @(123.0000 mm, 97.8700 mm): Reference field of C23
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(123.0000 mm, 97.8700 mm): Reference field of C23
+    @(123.0000 mm, 97.3850 mm): Segment of U11 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(125.5000 mm, 84.7700 mm): Reference field of C27
+    @(122.0000 mm, 84.7500 mm): Segment of D4 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(106.5000 mm, 105.0700 mm): Reference field of R17
+    @(106.2627 mm, 105.0225 mm): Segment of R16 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(117.7300 mm, 82.4700 mm): Segment of J33 on F.Silkscreen
+    @(118.3700 mm, 85.0000 mm): Reference field of C24
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(119.5000 mm, 77.0700 mm): Reference field of R30
+    @(119.2627 mm, 77.0225 mm): Segment of R29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(119.5000 mm, 75.0700 mm): Reference field of R29
+    @(119.2627 mm, 75.0225 mm): Segment of R28 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(128.7627 mm, 94.5225 mm): Segment of R32 on F.Silkscreen
+    @(129.0000 mm, 94.5700 mm): Reference field of R33
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.0000 mm, 92.5700 mm): Reference field of R32
+    @(128.7627 mm, 92.5225 mm): Segment of R31 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(104.0000 mm, 130.4000 mm): PCB text 'UBEC-C OUT' on F.Silkscreen
+    @(104.0000 mm, 131.2200 mm): Reference field of J7
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(109.3600 mm, 185.6700 mm): Segment of F1 on F.Silkscreen
+    @(118.5000 mm, 185.8000 mm): PCB text '30A' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(125.5600 mm, 178.7300 mm): Segment of F1 on F.Silkscreen
+    @(117.0000 mm, 179.0000 mm): Reference field of D1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(117.4600 mm, 177.8300 mm): Reference field of F1
+    @(121.9100 mm, 178.1500 mm): Segment of D1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(80.5000 mm, 124.0700 mm): Reference field of R26
+    @(80.2627 mm, 124.0225 mm): Segment of R25 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(89.5783 mm, 143.9699 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(89.5983 mm, 143.9352 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(89.6183 mm, 143.9006 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(89.6383 mm, 143.8659 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(89.6583 mm, 143.8313 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(89.6783 mm, 143.7966 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(89.6983 mm, 143.7620 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(89.7183 mm, 143.7274 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(89.7383 mm, 143.6927 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(80.5000 mm, 126.0700 mm): Reference field of R27
+    @(80.2627 mm, 126.0225 mm): Segment of R26 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(89.7583 mm, 143.6581 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(106.0000 mm, 162.6000 mm): Reference field of U1
+    @(105.8594 mm, 162.0100 mm): Segment of C1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(94.4907 mm, 145.6975 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(94.5115 mm, 145.6633 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(94.5324 mm, 145.6292 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(94.5524 mm, 145.5945 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(94.1630 mm, 146.1549 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(94.1891 mm, 146.1238 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(94.2143 mm, 146.0922 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(94.2395 mm, 146.0605 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(94.2638 mm, 146.0284 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(94.2881 mm, 145.9962 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(94.3585 mm, 145.8983 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(94.3820 mm, 145.8657 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(94.4037 mm, 145.8320 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(94.4263 mm, 145.7989 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+    @(94.3116 mm, 145.9636 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(94.3359 mm, 145.9315 mm): Segment of C30 on F.Silkscreen
+    @(87.8351 mm, 141.3700 mm): Reference field of C36
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(118.2627 mm, 116.0225 mm): Segment of R12 on F.Silkscreen
+    @(118.5000 mm, 116.0700 mm): Reference field of R13
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.8283 mm, 130.9406 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.8483 mm, 130.9752 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.8683 mm, 131.0099 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.8937 mm, 127.7620 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.9120 mm, 127.7977 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.9285 mm, 127.8343 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.9459 mm, 127.8705 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.9616 mm, 127.9076 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(136.9781 mm, 127.9442 mm): Segment of C33 on F.Silkscreen
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.9938 mm, 127.9814 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(137.0095 mm, 128.0185 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(137.0243 mm, 128.0562 mm): Segment of C33 on F.Silkscreen
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.7283 mm, 130.7674 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.7483 mm, 130.8020 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.7883 mm, 130.8713 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.8083 mm, 130.9059 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.7683 mm, 130.8366 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.6883 mm, 130.6981 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(132.7083 mm, 130.7327 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(137.0391 mm, 128.0938 mm): Segment of C33 on F.Silkscreen
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(137.0530 mm, 128.1319 mm): Segment of C33 on F.Silkscreen
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.7624 mm, 127.5145 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.7824 mm, 127.5492 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.8015 mm, 127.5843 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(136.8207 mm, 127.6195 mm): Segment of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.7451 mm, 131.2200 mm): Reference field of C39
+    @(133.2290 mm, 129.5545 mm): Circle of C33 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(141.7300 mm, 106.4600 mm): Segment of J24 on F.Silkscreen
+    @(141.9100 mm, 106.4500 mm): Reference field of C38
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(141.9100 mm, 106.4500 mm): Reference field of C38
+    @(141.7300 mm, 103.7000 mm): Segment of J24 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(142.2100 mm, 108.7500 mm): Reference field of C32
+    @(141.1987 mm, 109.2100 mm): Segment of C38 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(151.0530 mm, 133.5742 mm): Reference field of U2
+    @(150.6470 mm, 132.2776 mm): Reference field of R9
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(44.2667 mm, 121.8374 mm): Segment of F3 on F.Silkscreen
+    @(42.9420 mm, 121.9731 mm): Reference field of F4
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(56.7100 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(56.7500 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(56.7900 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(56.8300 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(56.8700 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(56.9100 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(56.9500 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(56.9900 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.0300 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(57.0700 mm, 112.9600 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(57.7900 mm, 114.0000 mm): Circle of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(74.4680 mm, 117.7776 mm): Reference field of R10
+    @(74.5000 mm, 118.5500 mm): Reference field of U3
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(67.0000 mm, 106.7500 mm): Segment of D3 on F.Silkscreen
+    @(70.5000 mm, 106.7700 mm): Reference field of C26
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(57.1100 mm, 118.0230 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(57.1500 mm, 118.0300 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.1900 mm, 118.0360 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.2300 mm, 118.0420 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.2700 mm, 118.0470 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.3100 mm, 118.0520 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(57.3500 mm, 118.0560 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(57.3900 mm, 118.0610 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(57.4300 mm, 118.0640 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.4700 mm, 118.0680 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(57.5100 mm, 118.0700 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.5500 mm, 118.0730 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+    @(57.6700 mm, 118.0780 mm): Segment of C29 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.7100 mm, 118.0790 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.7500 mm, 118.0800 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(57.7900 mm, 118.0800 mm): Segment of C29 on F.Silkscreen
+    @(58.0900 mm, 110.1500 mm): Reference field of C35
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(68.2627 mm, 98.5225 mm): Segment of R23 on F.Silkscreen
+    @(68.5000 mm, 98.5700 mm): Reference field of R24
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(68.5000 mm, 96.5700 mm): Reference field of R23
+    @(68.2627 mm, 96.5225 mm): Segment of R22 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(77.0000 mm, 97.3850 mm): Segment of U9 on F.Silkscreen
+    @(77.0000 mm, 97.8700 mm): Reference field of C21
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(77.0000 mm, 97.3850 mm): Segment of U9 on F.Silkscreen
+    @(77.0000 mm, 97.8700 mm): Reference field of C21
+
+** Found 181 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.3000 mm, 120.0000 mm): Pad 1 [+3V3] of U3 on F.Cu
+    @(72.3000 mm, 120.5000 mm): Pad 2 [+3V3] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.6750 mm, 106.5000 mm): Pad 1 [+3V3] of R17 on F.Cu
+    @(105.6750 mm, 104.5000 mm): Pad 1 [+3V3] of R16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(92.6750 mm, 106.5000 mm): Pad 1 [+3V3] of R15 on F.Cu
+    @(92.6750 mm, 104.5000 mm): Pad 1 [+3V3] of R14 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.8000 mm, 121.7750 mm): Pad 1 [+3V3] of C7 on F.Cu
+    @(76.7000 mm, 122.0000 mm): Pad 6 [+3V3] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.2000 mm, 126.0000 mm): Pad 6 [+3V3] of U4 on F.Cu
+    @(105.2250 mm, 125.0000 mm): Pad 1 [+3V3] of C8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(151.2333 mm, 137.6620 mm): Pad 6 [+3V3] of U2 on F.Cu
+    @(154.9785 mm, 137.7748 mm): Pad 1 [+3V3] of C6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.1500 mm, 110.8000 mm): Pad 1 [+3V3] of C18 on F.Cu
+    @(101.1375 mm, 107.5500 mm): Pad 5 [+3V3] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.3000 mm, 120.5000 mm): Pad 2 [+3V3] of U3 on F.Cu
+    @(76.7000 mm, 122.0000 mm): Pad 6 [+3V3] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.1375 mm, 107.5500 mm): Pad 5 [+3V3] of U6 on F.Cu
+    @(105.6750 mm, 106.5000 mm): Pad 1 [+3V3] of R17 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.4227 mm, 133.7300 mm): Pad 1 [+3V3] of U2 on F.Cu
+    @(151.2333 mm, 137.6620 mm): Pad 6 [+3V3] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.8000 mm, 124.0000 mm): Pad 1 [+3V3] of U4 on F.Cu
+    @(102.2000 mm, 126.0000 mm): Pad 6 [+3V3] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.3625 mm, 80.2750 mm): Pad 28 [+3V3] of U7 on F.Cu
+    @(102.6375 mm, 80.9250 mm): Pad 2 [+3V3] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.4000 mm, 81.2000 mm): PTH pad 1 [+3V3] of J33
+    @(119.8000 mm, 85.7750 mm): Pad 1 [+3V3] of C24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(91.6375 mm, 80.2750 mm): Pad 1 [+3V3] of U7 on F.Cu
+    @(97.3625 mm, 80.2750 mm): Pad 28 [+3V3] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.6375 mm, 80.9250 mm): Pad 2 [+3V3] of U8 on F.Cu
+    @(108.3625 mm, 80.2750 mm): Pad 28 [+3V3] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.4000 mm, 81.2000 mm): PTH pad 1 [+3V3] of J33
+    @(108.3625 mm, 80.2750 mm): Pad 28 [+3V3] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(92.6750 mm, 106.5000 mm): Pad 1 [+3V3] of R15 on F.Cu
+    @(101.1375 mm, 107.5500 mm): Pad 5 [+3V3] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3994 mm, 78.6207 mm): Pad 2 [+3V3] of J29 on F.Cu
+    @(56.8202 mm, 87.3214 mm): Pad 2 [+3V3] of J28 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.6375 mm, 80.9250 mm): Pad 2 [+3V3] of U8 on F.Cu
+    @(104.7250 mm, 91.6000 mm): Pad 1 [+3V3] of C20 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(93.7250 mm, 91.6000 mm): Pad 1 [+3V3] of C19 on F.Cu
+    @(104.7250 mm, 91.6000 mm): Pad 1 [+3V3] of C20 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.6750 mm, 104.5000 mm): Pad 1 [+3V3] of R16 on F.Cu
+    @(104.7250 mm, 91.6000 mm): Pad 1 [+3V3] of C20 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.1500 mm, 110.8000 mm): Pad 1 [+3V3] of C18 on F.Cu
+    @(97.8000 mm, 124.0000 mm): Pad 1 [+3V3] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.8000 mm, 124.0000 mm): Pad 1 [+3V3] of U4 on F.Cu
+    @(78.8000 mm, 121.7750 mm): Pad 1 [+3V3] of C7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.5000 mm, 100.5400 mm): PTH pad 2 [+3V3] of J30
+    @(119.8000 mm, 85.7750 mm): Pad 1 [+3V3] of C24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.3994 mm, 78.6207 mm): Pad 2 [+3V3] of J29 on F.Cu
+    @(91.6375 mm, 80.2750 mm): Pad 1 [+3V3] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.4227 mm, 133.7300 mm): Pad 1 [+3V3] of U2 on F.Cu
+    @(133.5000 mm, 100.5400 mm): PTH pad 2 [+3V3] of J30
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.8625 mm, 109.4500 mm): Pad 3 [+5V] of U6 on F.Cu
+    @(98.8625 mm, 107.5500 mm): Pad 1 [+5V] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(95.4250 mm, 110.8000 mm): Pad 1 [+5V] of C17 on F.Cu
+    @(98.8625 mm, 109.4500 mm): Pad 3 [+5V] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.1375 mm, 114.0750 mm): Pad 1 [+5V] of U10 on F.Cu
+    @(95.4250 mm, 110.8000 mm): Pad 1 [+5V] of C17 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.0000 mm, 112.4750 mm): Pad 1 [+5V] of C15 on F.Cu
+    @(126.2500 mm, 112.0000 mm): Pad 2 [+5V] of L1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.0000 mm, 112.4750 mm): Pad 1 [+5V] of C15 on F.Cu
+    @(130.0000 mm, 117.2750 mm): Pad 1 [+5V] of C16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(124.7250 mm, 86.2000 mm): Pad 1 [+5V] of C27 on F.Cu
+    @(125.8625 mm, 91.0750 mm): Pad 20 [+5V] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.8625 mm, 114.0750 mm): Pad 20 [+5V] of U10 on F.Cu
+    @(106.3000 mm, 117.7750 mm): Pad 1 [+5V] of C22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.8625 mm, 91.0750 mm): Pad 20 [+5V] of U11 on F.Cu
+    @(120.1375 mm, 91.0750 mm): Pad 1 [+5V] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.1375 mm, 91.0750 mm): Pad 1 [+5V] of U9 on F.Cu
+    @(79.8625 mm, 91.0750 mm): Pad 20 [+5V] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.8625 mm, 114.0750 mm): Pad 20 [+5V] of U10 on F.Cu
+    @(97.1375 mm, 114.0750 mm): Pad 1 [+5V] of U10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.2250 mm, 99.3000 mm): Pad 1 [+5V] of C23 on F.Cu
+    @(122.8625 mm, 105.0500 mm): Pad 1 [+5V] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.0500 mm, 80.3500 mm): Pad 1 [+5V] of D4 on F.Cu
+    @(124.7250 mm, 86.2000 mm): Pad 1 [+5V] of C27 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.0500 mm, 102.3500 mm): Pad 1 [+5V] of D3 on F.Cu
+    @(69.7250 mm, 108.2000 mm): Pad 1 [+5V] of C26 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.2500 mm, 112.0000 mm): Pad 2 [+5V] of L1 on F.Cu
+    @(122.8625 mm, 105.0500 mm): Pad 1 [+5V] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.2250 mm, 99.3000 mm): Pad 1 [+5V] of C21 on F.Cu
+    @(74.1375 mm, 91.0750 mm): Pad 1 [+5V] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.2250 mm, 99.3000 mm): Pad 1 [+5V] of C23 on F.Cu
+    @(120.1375 mm, 91.0750 mm): Pad 1 [+5V] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.2250 mm, 99.3000 mm): Pad 1 [+5V] of C21 on F.Cu
+    @(68.0500 mm, 102.3500 mm): Pad 1 [+5V] of D3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.3500 mm, 123.5000 mm): Pad 1 [+5V] of D2 on F.Cu
+    @(130.0000 mm, 117.2750 mm): Pad 1 [+5V] of C16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.3540 mm, 84.2590 mm): PTH pad 1 [+5V] of BZ1
+    @(124.7250 mm, 86.2000 mm): Pad 1 [+5V] of C27 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 124.4000 mm): PTH pad 21 [+5V] of J8
+    @(97.1375 mm, 114.0750 mm): Pad 1 [+5V] of U10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.3000 mm, 117.7750 mm): Pad 1 [+5V] of C22 on F.Cu
+    @(123.3500 mm, 123.5000 mm): Pad 1 [+5V] of D2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(95.4250 mm, 110.8000 mm): Pad 1 [+5V] of C17 on F.Cu
+    @(76.2250 mm, 99.3000 mm): Pad 1 [+5V] of C21 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(151.7333 mm, 136.7960 mm): Pad 8 [6V_A] of U2 on F.Cu
+    @(151.9833 mm, 136.3630 mm): Pad 9 [6V_A] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.0292 mm, 118.9481 mm): Zone [6V_A] on F.Cu
+    @(151.9833 mm, 136.3630 mm): Pad 9 [6V_A] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.3253 mm, 132.0601 mm): Zone [6V_A_RAW] on F.Cu
+    @(152.2333 mm, 135.9300 mm): Pad 10 [6V_A_RAW] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.7000 mm, 120.5000 mm): Pad 9 [6V_B] of U3 on F.Cu
+    @(76.7000 mm, 121.0000 mm): Pad 8 [6V_B] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.7000 mm, 120.5000 mm): Pad 9 [6V_B] of U3 on F.Cu
+    @(62.8591 mm, 125.0518 mm): Zone [6V_B] on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.7851 mm, 116.0981 mm): Zone [6V_B_RAW] on F.Cu
+    @(76.7000 mm, 120.0000 mm): Pad 10 [6V_B_RAW] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.2000 mm, 125.0000 mm): Pad 8 [6V_C] of U4 on F.Cu
+    @(102.2000 mm, 124.5000 mm): Pad 9 [6V_C] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.6000 mm, 132.0000 mm): Zone [6V_C] on F.Cu
+    @(102.2000 mm, 125.0000 mm): Pad 8 [6V_C] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(95.0000 mm, 132.4000 mm): Zone [6V_C_RAW] on F.Cu
+    @(102.2000 mm, 124.0000 mm): Pad 10 [6V_C_RAW] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.1375 mm, 105.0500 mm): Pad 6 [BUCK5_BST] of U5 on F.Cu
+    @(128.6000 mm, 106.7750 mm): Pad 1 [BUCK5_BST] of C12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.6000 mm, 105.2250 mm): Pad 2 [BUCK5_SW] of C12 on F.Cu
+    @(125.1375 mm, 106.0000 mm): Pad 5 [BUCK5_SW] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.1375 mm, 106.0000 mm): Pad 5 [BUCK5_SW] of U5 on F.Cu
+    @(121.7500 mm, 112.0000 mm): Pad 1 [BUCK5_SW] of L1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.6750 mm, 117.5000 mm): Pad 1 [BUCK_EN] of R13 on F.Cu
+    @(119.3250 mm, 115.5000 mm): Pad 2 [BUCK_EN] of R12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.3250 mm, 115.5000 mm): Pad 2 [BUCK_EN] of R12 on F.Cu
+    @(122.8625 mm, 106.0000 mm): Pad 2 [BUCK_EN] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.6750 mm, 74.5000 mm): Pad 1 [BUF_L1C] of R19 on F.Cu
+    @(79.8625 mm, 92.3750 mm): Pad 18 [BUF_L1C] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.6750 mm, 76.5000 mm): Pad 1 [BUF_L1F] of R20 on F.Cu
+    @(79.8625 mm, 93.0250 mm): Pad 17 [BUF_L1F] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.6750 mm, 78.5000 mm): Pad 1 [BUF_L1T] of R21 on F.Cu
+    @(79.8625 mm, 93.6750 mm): Pad 16 [BUF_L1T] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(67.6750 mm, 96.0000 mm): Pad 1 [BUF_L2C] of R22 on F.Cu
+    @(79.8625 mm, 94.3250 mm): Pad 15 [BUF_L2C] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(67.6750 mm, 98.0000 mm): Pad 1 [BUF_L2F] of R23 on F.Cu
+    @(79.8625 mm, 94.9750 mm): Pad 14 [BUF_L2F] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(67.6750 mm, 100.0000 mm): Pad 1 [BUF_L2T] of R24 on F.Cu
+    @(79.8625 mm, 95.6250 mm): Pad 13 [BUF_L2T] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.6750 mm, 123.5000 mm): Pad 1 [BUF_L3C] of R25 on F.Cu
+    @(79.8625 mm, 96.2750 mm): Pad 12 [BUF_L3C] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.6750 mm, 125.5000 mm): Pad 1 [BUF_L3F] of R26 on F.Cu
+    @(79.8625 mm, 96.9250 mm): Pad 11 [BUF_L3F] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.6750 mm, 127.5000 mm): Pad 1 [BUF_L3T] of R27 on F.Cu
+    @(102.8625 mm, 115.3750 mm): Pad 18 [BUF_L3T] of U10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.8625 mm, 116.0250 mm): Pad 17 [BUF_R1C] of U10 on F.Cu
+    @(118.6750 mm, 74.5000 mm): Pad 1 [BUF_R1C] of R28 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.8625 mm, 116.6750 mm): Pad 16 [BUF_R1F] of U10 on F.Cu
+    @(118.6750 mm, 76.5000 mm): Pad 1 [BUF_R1F] of R29 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.8625 mm, 117.3250 mm): Pad 15 [BUF_R1T] of U10 on F.Cu
+    @(118.6750 mm, 78.5000 mm): Pad 1 [BUF_R1T] of R30 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.8625 mm, 117.9750 mm): Pad 14 [BUF_R2C] of U10 on F.Cu
+    @(128.1750 mm, 92.0000 mm): Pad 1 [BUF_R2C] of R31 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.8625 mm, 118.6250 mm): Pad 13 [BUF_R2F] of U10 on F.Cu
+    @(128.1750 mm, 94.0000 mm): Pad 1 [BUF_R2F] of R32 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.8625 mm, 119.2750 mm): Pad 12 [BUF_R2T] of U10 on F.Cu
+    @(128.1750 mm, 96.0000 mm): Pad 1 [BUF_R2T] of R33 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.8625 mm, 119.9250 mm): Pad 11 [BUF_R3C] of U10 on F.Cu
+    @(118.6750 mm, 123.5000 mm): Pad 1 [BUF_R3C] of R34 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.6750 mm, 125.5000 mm): Pad 1 [BUF_R3F] of R35 on F.Cu
+    @(125.8625 mm, 92.3750 mm): Pad 18 [BUF_R3F] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.6750 mm, 127.5000 mm): Pad 1 [BUF_R3T] of R36 on F.Cu
+    @(125.8625 mm, 93.0250 mm): Pad 17 [BUF_R3T] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.8625 mm, 93.6750 mm): Pad 16 [BUF_WS] of U11 on F.Cu
+    @(126.6750 mm, 99.3000 mm): Pad 1 [BUF_WS] of R37 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(124.0625 mm, 118.5500 mm): Pad 1 [BUZZER] of Q5 on F.Cu
+    @(129.5000 mm, 121.4250 mm): Pad 1 [BUZZER] of R8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 83.7600 mm): PTH pad 5 [BUZZER] of J8
+    @(124.0625 mm, 118.5500 mm): Pad 1 [BUZZER] of Q5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.9375 mm, 119.5000 mm): Pad 3 [BUZ_DRV] of Q5 on F.Cu
+    @(126.6500 mm, 123.5000 mm): Pad 2 [BUZ_DRV] of D2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.2969 mm, 81.1678 mm): PTH pad 2 [BUZ_DRV] of BZ1
+    @(125.9375 mm, 119.5000 mm): Pad 3 [BUZ_DRV] of Q5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.2540 mm, 155.8560 mm): PTH pad 1 [ESTOP_A] of J31
+    @(39.2775 mm, 151.4255 mm): Pad 2 [ESTOP_A] of R4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.1920 mm, 150.9699 mm): Pad 1 [ESTOP_B] of Q4 on F.Cu
+    @(42.0945 mm, 151.7045 mm): Pad 1 [ESTOP_B] of R3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.9840 mm, 153.6563 mm): PTH pad 2 [ESTOP_B] of J31
+    @(38.1105 mm, 154.0045 mm): Pad 1 [ESTOP_B] of R5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.1105 mm, 154.0045 mm): Pad 1 [ESTOP_B] of R5 on F.Cu
+    @(42.0945 mm, 151.7045 mm): Pad 1 [ESTOP_B] of R3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.2855 mm, 152.5755 mm): Pad 2 [ESTOP_SENSE] of R5 on F.Cu
+    @(87.3000 mm, 88.8400 mm): PTH pad 7 [ESTOP_SENSE] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 93.9200 mm): PTH pad 9 [IMU_INT] of J8
+    @(116.4000 mm, 91.3600 mm): PTH pad 5 [IMU_INT] of J33
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.8000 mm, 125.0000 mm): Pad 3 [INA_ALERT] of U4 on F.Cu
+    @(107.3250 mm, 106.5000 mm): Pad 2 [INA_ALERT] of R17 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.3250 mm, 106.5000 mm): Pad 2 [INA_ALERT] of R17 on F.Cu
+    @(87.3000 mm, 91.3800 mm): PTH pad 8 [INA_ALERT] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.3000 mm, 121.0000 mm): Pad 3 [INA_ALERT] of U3 on F.Cu
+    @(97.8000 mm, 125.0000 mm): Pad 3 [INA_ALERT] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.3250 mm, 106.5000 mm): Pad 2 [INA_ALERT] of R17 on F.Cu
+    @(147.9227 mm, 134.5960 mm): Pad 3 [INA_ALERT] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.0500 mm, 105.6500 mm): Pad 2 [LED_CHAIN] of D3 on F.Cu
+    @(127.9500 mm, 80.3500 mm): Pad 4 [LED_CHAIN] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.9500 mm, 102.3500 mm): Pad 4 [LED_DIN] of D3 on F.Cu
+    @(128.3250 mm, 99.3000 mm): Pad 2 [LED_DIN] of R37 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.1375 mm, 165.0000 mm): Pad 5 [LM_GATE] of U1 on F.Cu
+    @(110.0200 mm, 168.5400 mm): Pad 1 [LM_GATE] of Q1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.8625 mm, 164.0500 mm): Pad 1 [LM_VCAP] of U1 on F.Cu
+    @(105.2250 mm, 161.5000 mm): Pad 1 [LM_VCAP] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.1375 mm, 91.7250 mm): Pad 2 [PWM_L1C] of U9 on F.Cu
+    @(91.6375 mm, 83.5250 mm): Pad 6 [PWM_L1C] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.1375 mm, 92.3750 mm): Pad 3 [PWM_L1F] of U9 on F.Cu
+    @(91.6375 mm, 84.1750 mm): Pad 7 [PWM_L1F] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.1375 mm, 93.0250 mm): Pad 4 [PWM_L1T] of U9 on F.Cu
+    @(91.6375 mm, 84.8250 mm): Pad 8 [PWM_L1T] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.1375 mm, 93.6750 mm): Pad 5 [PWM_L2C] of U9 on F.Cu
+    @(91.6375 mm, 85.4750 mm): Pad 9 [PWM_L2C] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.1375 mm, 94.3250 mm): Pad 6 [PWM_L2F] of U9 on F.Cu
+    @(91.6375 mm, 86.1250 mm): Pad 10 [PWM_L2F] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.1375 mm, 94.9750 mm): Pad 7 [PWM_L2T] of U9 on F.Cu
+    @(91.6375 mm, 86.7750 mm): Pad 11 [PWM_L2T] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.1375 mm, 95.6250 mm): Pad 8 [PWM_L3C] of U9 on F.Cu
+    @(91.6375 mm, 87.4250 mm): Pad 12 [PWM_L3C] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.1375 mm, 96.2750 mm): Pad 9 [PWM_L3F] of U9 on F.Cu
+    @(91.6375 mm, 88.0750 mm): Pad 13 [PWM_L3F] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.1375 mm, 114.7250 mm): Pad 2 [PWM_L3T] of U10 on F.Cu
+    @(97.3625 mm, 88.7250 mm): Pad 15 [PWM_L3T] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.1375 mm, 115.3750 mm): Pad 3 [PWM_R1C] of U10 on F.Cu
+    @(102.6375 mm, 83.5250 mm): Pad 6 [PWM_R1C] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.1375 mm, 116.0250 mm): Pad 4 [PWM_R1F] of U10 on F.Cu
+    @(102.6375 mm, 84.1750 mm): Pad 7 [PWM_R1F] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.1375 mm, 116.6750 mm): Pad 5 [PWM_R1T] of U10 on F.Cu
+    @(102.6375 mm, 84.8250 mm): Pad 8 [PWM_R1T] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.1375 mm, 117.3250 mm): Pad 6 [PWM_R2C] of U10 on F.Cu
+    @(102.6375 mm, 85.4750 mm): Pad 9 [PWM_R2C] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.1375 mm, 117.9750 mm): Pad 7 [PWM_R2F] of U10 on F.Cu
+    @(102.6375 mm, 86.1250 mm): Pad 10 [PWM_R2F] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.1375 mm, 118.6250 mm): Pad 8 [PWM_R2T] of U10 on F.Cu
+    @(102.6375 mm, 86.7750 mm): Pad 11 [PWM_R2T] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.1375 mm, 119.2750 mm): Pad 9 [PWM_R3C] of U10 on F.Cu
+    @(102.6375 mm, 87.4250 mm): Pad 12 [PWM_R3C] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.6375 mm, 88.0750 mm): Pad 13 [PWM_R3F] of U8 on F.Cu
+    @(120.1375 mm, 91.7250 mm): Pad 2 [PWM_R3F] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.3625 mm, 88.7250 mm): Pad 15 [PWM_R3T] of U8 on F.Cu
+    @(120.1375 mm, 92.3750 mm): Pad 3 [PWM_R3T] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.8140 mm, 143.3623 mm): PTH pad 2 [PWR_SW] of J32
+    @(117.6750 mm, 115.5000 mm): Pad 1 [PWR_SW] of R12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.3250 mm, 106.5000 mm): Pad 2 [SCL] of R15 on F.Cu
+    @(87.3000 mm, 109.1600 mm): PTH pad 15 [SCL] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.4000 mm, 86.2800 mm): PTH pad 3 [SCL] of J33
+    @(108.3625 mm, 81.5750 mm): Pad 26 [SCL] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.3690 mm, 76.8715 mm): Pad 4 [SCL] of J29 on F.Cu
+    @(57.4049 mm, 85.4088 mm): Pad 4 [SCL] of J28 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.3625 mm, 81.5750 mm): Pad 26 [SCL] of U8 on F.Cu
+    @(97.3625 mm, 81.5750 mm): Pad 26 [SCL] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 109.1600 mm): PTH pad 15 [SCL] of J8
+    @(72.3000 mm, 122.0000 mm): Pad 5 [SCL] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.8000 mm, 126.0000 mm): Pad 5 [SCL] of U4 on F.Cu
+    @(94.3250 mm, 106.5000 mm): Pad 2 [SCL] of R15 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.3625 mm, 81.5750 mm): Pad 26 [SCL] of U7 on F.Cu
+    @(94.3250 mm, 106.5000 mm): Pad 2 [SCL] of R15 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.3690 mm, 76.8715 mm): Pad 4 [SCL] of J29 on F.Cu
+    @(97.3625 mm, 81.5750 mm): Pad 26 [SCL] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.8000 mm, 126.0000 mm): Pad 5 [SCL] of U4 on F.Cu
+    @(147.4227 mm, 135.4620 mm): Pad 5 [SCL] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.8000 mm, 124.5000 mm): Pad 2 [SDA] of U4 on F.Cu
+    @(97.8000 mm, 125.5000 mm): Pad 4 [SDA] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.3250 mm, 104.5000 mm): Pad 2 [SDA] of R14 on F.Cu
+    @(87.3000 mm, 101.5400 mm): PTH pad 12 [SDA] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.8842 mm, 77.7461 mm): Pad 3 [SDA] of J29 on F.Cu
+    @(57.1126 mm, 86.3651 mm): Pad 3 [SDA] of J28 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.3625 mm, 80.9250 mm): Pad 27 [SDA] of U7 on F.Cu
+    @(108.3625 mm, 80.9250 mm): Pad 27 [SDA] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.4000 mm, 88.8200 mm): PTH pad 4 [SDA] of J33
+    @(108.3625 mm, 80.9250 mm): Pad 27 [SDA] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.3250 mm, 104.5000 mm): Pad 2 [SDA] of R14 on F.Cu
+    @(97.8000 mm, 124.5000 mm): Pad 2 [SDA] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.3625 mm, 80.9250 mm): Pad 27 [SDA] of U7 on F.Cu
+    @(87.3000 mm, 101.5400 mm): PTH pad 12 [SDA] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 101.5400 mm): PTH pad 12 [SDA] of J8
+    @(72.3000 mm, 121.5000 mm): Pad 4 [SDA] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 101.5400 mm): PTH pad 12 [SDA] of J8
+    @(57.1126 mm, 86.3651 mm): Pad 3 [SDA] of J28 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.8000 mm, 125.5000 mm): Pad 4 [SDA] of U4 on F.Cu
+    @(147.6727 mm, 135.0290 mm): Pad 4 [SDA] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.1025 mm, 152.8545 mm): Pad 1 [SERVO_EN] of R4 on F.Cu
+    @(87.3000 mm, 114.2400 mm): PTH pad 17 [SERVO_EN] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.3625 mm, 83.5250 mm): Pad 23 [SERVO_OE] of U8 on F.Cu
+    @(97.3625 mm, 83.5250 mm): Pad 23 [SERVO_OE] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.3250 mm, 104.5000 mm): Pad 2 [SERVO_OE] of R16 on F.Cu
+    @(108.3625 mm, 83.5250 mm): Pad 23 [SERVO_OE] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 111.7000 mm): PTH pad 16 [SERVO_OE] of J8
+    @(107.3250 mm, 104.5000 mm): Pad 2 [SERVO_OE] of R16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.0772 mm, 148.8711 mm): Pad 3 [SW_DRV] of Q4 on F.Cu
+    @(48.5445 mm, 146.0755 mm): Pad 2 [SW_DRV] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(50.3975 mm, 144.4858 mm): Pad 2 [SW_GATE] of C4 on F.Cu
+    @(52.2775 mm, 143.3425 mm): Pad 2 [SW_GATE] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.3695 mm, 147.5045 mm): Pad 1 [SW_GATE] of R2 on F.Cu
+    @(50.3975 mm, 144.4858 mm): Pad 2 [SW_GATE] of C4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.8515 mm, 139.9688 mm): Pad 1 [SW_GATE] of Q2 on F.Cu
+    @(50.3975 mm, 144.4858 mm): Pad 2 [SW_GATE] of C4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.0575 mm, 144.4688 mm): Pad 1 [SW_GATE] of Q3 on F.Cu
+    @(49.3695 mm, 147.5045 mm): Pad 1 [SW_GATE] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.3250 mm, 74.5000 mm): Pad 2 [S_L1C] of R19 on F.Cu
+    @(85.4390 mm, 64.6204 mm): PTH pad 3 [S_L1C] of J10
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.0400 mm, 67.1604 mm): PTH pad 3 [S_L1F] of J11
+    @(81.3250 mm, 76.5000 mm): Pad 2 [S_L1F] of R20 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.6410 mm, 69.7004 mm): PTH pad 3 [S_L1T] of J12
+    @(81.3250 mm, 78.5000 mm): Pad 2 [S_L1T] of R21 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(62.0800 mm, 94.9200 mm): PTH pad 3 [S_L2C] of J13
+    @(69.3250 mm, 96.0000 mm): Pad 2 [S_L2C] of R22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(62.0800 mm, 100.0000 mm): PTH pad 3 [S_L2F] of J14
+    @(69.3250 mm, 98.0000 mm): Pad 2 [S_L2F] of R23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(62.0800 mm, 105.0800 mm): PTH pad 3 [S_L2T] of J15
+    @(69.3250 mm, 100.0000 mm): Pad 2 [S_L2T] of R24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.6410 mm, 130.2996 mm): PTH pad 3 [S_L3C] of J16
+    @(81.3250 mm, 123.5000 mm): Pad 2 [S_L3C] of R25 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.0400 mm, 132.8396 mm): PTH pad 3 [S_L3F] of J17
+    @(81.3250 mm, 125.5000 mm): Pad 2 [S_L3F] of R26 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.3250 mm, 127.5000 mm): Pad 2 [S_L3T] of R27 on F.Cu
+    @(85.4390 mm, 135.3796 mm): PTH pad 3 [S_L3T] of J18
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.5610 mm, 64.6204 mm): PTH pad 3 [S_R1C] of J19
+    @(120.3250 mm, 74.5000 mm): Pad 2 [S_R1C] of R28 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.9600 mm, 67.1604 mm): PTH pad 3 [S_R1F] of J20
+    @(120.3250 mm, 76.5000 mm): Pad 2 [S_R1F] of R29 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.3250 mm, 78.5000 mm): Pad 2 [S_R1T] of R30 on F.Cu
+    @(123.3590 mm, 69.7004 mm): PTH pad 3 [S_R1T] of J21
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.8250 mm, 92.0000 mm): Pad 2 [S_R2C] of R31 on F.Cu
+    @(137.9200 mm, 94.9200 mm): PTH pad 3 [S_R2C] of J22
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.8250 mm, 94.0000 mm): Pad 2 [S_R2F] of R32 on F.Cu
+    @(137.9200 mm, 100.0000 mm): PTH pad 3 [S_R2F] of J23
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.8250 mm, 96.0000 mm): Pad 2 [S_R2T] of R33 on F.Cu
+    @(137.9200 mm, 105.0800 mm): PTH pad 3 [S_R2T] of J24
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.3250 mm, 123.5000 mm): Pad 2 [S_R3C] of R34 on F.Cu
+    @(123.3590 mm, 130.2996 mm): PTH pad 3 [S_R3C] of J25
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.9600 mm, 132.8396 mm): PTH pad 3 [S_R3F] of J26
+    @(120.3250 mm, 125.5000 mm): Pad 2 [S_R3F] of R35 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.5610 mm, 135.3796 mm): PTH pad 3 [S_R3T] of J27
+    @(120.3250 mm, 127.5000 mm): Pad 2 [S_R3T] of R36 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 99.0000 mm): PTH pad 11 [UART_RX] of J8
+    @(133.5000 mm, 105.6200 mm): PTH pad 4 [UART_RX] of J30
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 96.4600 mm): PTH pad 10 [UART_TX] of J8
+    @(133.5000 mm, 103.0800 mm): PTH pad 3 [UART_TX] of J30
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(51.1725 mm, 145.8282 mm): Pad 1 [VBAT] of C4 on F.Cu
+    @(53.1025 mm, 144.7715 mm): Pad 1 [VBAT] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.2000 mm, 111.5750 mm): Pad 1 [VBAT] of C14 on F.Cu
+    @(118.2000 mm, 107.9750 mm): Pad 1 [VBAT] of C13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.2000 mm, 107.9750 mm): Pad 1 [VBAT] of C13 on F.Cu
+    @(122.8625 mm, 106.9500 mm): Pad 3 [VBAT] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.1375 mm, 165.9500 mm): Pad 4 [VBAT] of U1 on F.Cu
+    @(114.2438 mm, 151.3615 mm): Zone [VBAT] on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.0157 mm, 131.7452 mm): Zone [VBAT] on F.Cu
+    @(53.1025 mm, 144.7715 mm): Pad 1 [VBAT] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.0157 mm, 131.7452 mm): Zone [VBAT] on F.Cu
+    @(35.0840 mm, 145.5620 mm): PTH pad 1 [VBAT] of J32
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.1750 mm, 82.0000 mm): Pad 1 [VBAT] of R6 on F.Cu
+    @(118.2000 mm, 107.9750 mm): Pad 1 [VBAT] of C13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.2000 mm, 111.5750 mm): Pad 1 [VBAT] of C14 on F.Cu
+    @(114.2438 mm, 151.3615 mm): Zone [VBAT] on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.1750 mm, 84.0000 mm): Pad 1 [VBAT_ADC] of R7 on F.Cu
+    @(82.2250 mm, 86.0000 mm): Pad 1 [VBAT_ADC] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(83.8250 mm, 82.0000 mm): Pad 2 [VBAT_ADC] of R6 on F.Cu
+    @(82.1750 mm, 84.0000 mm): Pad 1 [VBAT_ADC] of R7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 81.2200 mm): PTH pad 4 [VBAT_ADC] of J8
+    @(83.8250 mm, 82.0000 mm): Pad 2 [VBAT_ADC] of R6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.1375 mm, 164.0500 mm): Pad 6 [VBAT_F] of U1 on F.Cu
+    @(106.7750 mm, 161.5000 mm): Pad 2 [VBAT_F] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.8625 mm, 165.9500 mm): Pad 3 [VBAT_F] of U1 on F.Cu
+    @(107.1375 mm, 164.0500 mm): Pad 6 [VBAT_F] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.1375 mm, 164.0500 mm): Pad 6 [VBAT_F] of U1 on F.Cu
+    @(113.0000 mm, 166.8000 mm): Zone [VBAT_F] on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.3000 mm, 86.3000 mm): PTH pad 6 [WS_DATA_3V3] of J8
+    @(120.1375 mm, 93.0250 mm): Pad 4 [WS_DATA_3V3] of U11 on F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

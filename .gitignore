@@ -1,0 +1,29 @@
+# --- KiCad: Sperr- und Backup-Dateien, lokale Einstellungen
+*.lck
+~*.lck
+*-backups/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+\#auto_saved_files#
+
+# --- Editor- und Tool-Verläufe
+.history/
+.mcp-backups/
+.vscode/
+
+# --- Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# --- Trainingsläufe: nur das finale Modell und den frühen Vergleichsstand hochladen
+hexapod_sim/runs/*
+!hexapod_sim/runs/final_v1.zip
+!hexapod_sim/runs/final_v1_vecnorm.pkl
+!hexapod_sim/runs/snap_0005M.zip
+!hexapod_sim/runs/snap_0005M_vecnorm.pkl
+
+# --- Gerenderte Videos (lieber direkt auf Insta/YouTube)
+*.mp4

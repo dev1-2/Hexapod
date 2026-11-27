@@ -1,0 +1,77 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0")
+
+  (uuid edbf8fd3-32a2-44d8-9d95-1fc7f1b1baa7)
+
+  (paper "A4")
+
+  (lib_symbols
+  )
+
+  (sheet (at 30.0 40.0) (size 50.0 30.0) (fields_autoplaced yes)
+    (stroke (width 0.0006) (type default))
+    (fill (color 0 0 0 0.0000))
+    (uuid "4b256222-04a4-49ae-b0b2-9fa6a36362bb")
+    (property "Sheetname" "Power-Eingang" (at 32.54 38.73 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "power_input.kicad_sch" (at 32.54 71.27 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "hexapod"
+        (path "/edbf8fd3-32a2-44d8-9d95-1fc7f1b1baa7" (page "2"))
+      )
+    )
+  )
+  (sheet (at 100.0 40.0) (size 50.0 30.0) (fields_autoplaced yes)
+    (stroke (width 0.0006) (type default))
+    (fill (color 0 0 0 0.0000))
+    (uuid "ee2b6444-9bcd-441f-819b-cba76774b206")
+    (property "Sheetname" "Servo-Domaenen" (at 102.54 38.73 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "servo_domains.kicad_sch" (at 102.54 71.27 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "hexapod"
+        (path "/edbf8fd3-32a2-44d8-9d95-1fc7f1b1baa7" (page "3"))
+      )
+    )
+  )
+  (sheet (at 30.0 100.0) (size 50.0 30.0) (fields_autoplaced yes)
+    (stroke (width 0.0006) (type default))
+    (fill (color 0 0 0 0.0000))
+    (uuid "f60de444-8e5d-4041-9237-9bfbb813b557")
+    (property "Sheetname" "Logik" (at 32.54 98.73 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "logic.kicad_sch" (at 32.54 131.27 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "hexapod"
+        (path "/edbf8fd3-32a2-44d8-9d95-1fc7f1b1baa7" (page "4"))
+      )
+    )
+  )
+  (sheet (at 100.0 100.0) (size 50.0 30.0) (fields_autoplaced yes)
+    (stroke (width 0.0006) (type default))
+    (fill (color 0 0 0 0.0000))
+    (uuid "deccb865-0a39-46f3-9a60-96dbba576e5f")
+    (property "Sheetname" "Stecker" (at 102.54 98.73 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "connectors.kicad_sch" (at 102.54 131.27 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "hexapod"
+        (path "/edbf8fd3-32a2-44d8-9d95-1fc7f1b1baa7" (page "5"))
+      )
+    )
+  )
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

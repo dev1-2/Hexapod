@@ -1,0 +1,40 @@
+(version 1)
+# JLCPCB 2 oz: Mindestabstand 0,2 mm (8 mil) auch fuer Signale
+(rule "Min_clearance_2oz"
+	(constraint clearance (min 0.2mm)))
+# Hexapod: Mindestbreiten fuer Hochstrompfade (2 oz Aussenlagen, IPC-2221, dT 10 K)
+# VBAT: 15 A Dauer / 30 A Peak -> Flaechen bevorzugt, Bahnen min 4 mm (opt 6 mm)
+(rule "HC_VBAT_width"
+	(condition "A.NetClass == 'HC_VBAT'")
+	(constraint track_width (min 4mm) (opt 6mm)))
+# UBEC-Eingaenge (Domaene, 11 V Seite): ~5 A Peak
+(rule "HC_DOMAIN_IN_width"
+	(condition "A.NetClass == 'HC_DOMAIN_IN'")
+	(constraint track_width (min 2mm) (opt 2.5mm)))
+# 6V_x: Bus als Flaeche >= 5 mm, Bein-Abzweig 3 mm, Servo-Pin-Stich min 1 mm
+(rule "HC_SERVO_6V_width"
+	(condition "A.NetClass == 'HC_SERVO_6V'")
+	(constraint track_width (min 1mm) (opt 3mm)))
+(rule "PWR_LOGIC_width"
+	(condition "A.NetClass == 'PWR_LOGIC'")
+	(constraint track_width (min 0.4mm) (opt 0.6mm)))
+(rule "GND_width"
+	(condition "A.NetClass == 'GND'")
+	(constraint track_width (min 0.25mm) (opt 1mm)))
+# Hochstrom-Klassen: groesserer Abstand zu allem anderen
+(rule "HC_clearance"
+	(condition "A.NetClass == 'HC_VBAT' || A.NetClass == 'HC_DOMAIN_IN' || A.NetClass == 'HC_SERVO_6V'")
+	(constraint clearance (min 0.3mm)))
+# Signale (PWM/I2C/UART): Standard 0.25 mm, min 0.2 mm (Board-Default)
+# INA226 (VSSOP-10, 0,5 mm Pitch): Pad-zu-Pad innerhalb des ICs 0,2 mm (JLC 2 oz Minimum 0,2 mm)
+(rule "INA226_fine_pitch"
+	(condition "A.memberOfFootprint('U2') || A.memberOfFootprint('U3') || A.memberOfFootprint('U4') || B.memberOfFootprint('U2') || B.memberOfFootprint('U3') || B.memberOfFootprint('U4')")
+	(constraint clearance (min 0.2mm)))
+# THT-GND-Pads haengen massiv an der B.Cu-GND-Flaeche; auf F.Cu reicht 1 Spoke
+(rule "GND_min_spokes"
+	(condition "A.NetName == 'GND'")
+	(constraint min_resolved_spokes 1))
+# JLCPCB 2 oz: Restring >= 0,2 mm (Vias 0,7/0,3 mm)
+(rule "Via_annular_2oz"
+	(condition "A.Type == 'Via'")
+	(constraint annular_width (min 0.2mm)))
