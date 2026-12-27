@@ -39,6 +39,9 @@ SERVO_KV = 0.25         # Nm·s/rad
 SERVO_ARMATURE = 0.005  # Getriebe-Trägheit
 SERVO_US_PER_RAD = 2000.0 / math.pi   # 500..2500 µs = 180°
 SERVO_CENTER_US = 1500.0
+# Gelenkwinkel (coxa, femur, tibia), den der Servo bei 1500 µs hat: so wird das Horn aufgesteckt.
+# Bei der Tibia geht 0 nicht: 1,80 rad wären 2646 µs, der Servo hört aber bei 2500 µs auf.
+SERVO_ZERO = [0.0, 0.0, 1.40]         # Tibia bei 1500 µs um 80° abgewinkelt
 
 # Gelenkwinkel [rad]. Femur/Tibia: positiv = nach unten drehen.
 NOMINAL = [0.0, -0.40, 1.80]          # Stand-Pose je Bein (coxa, femur, tibia)
