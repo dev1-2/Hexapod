@@ -48,4 +48,4 @@ python train.py --watch                      # selbst trainieren
 - [ ] Antennen-Position des DevKits gegen das Datenblatt prüfen
 - [ ] LCSC-Teilenummern verifizieren
 - [ ] Beinlängen und Massen in `hexapod_sim/config.py` an die echte Mechanik anpassen und neu trainieren
-- [ ] Servo-Zuordnung, Drehrichtungen und IMU-Achsen im ESP32-Sketch eintragen
+- [ ] Drehrichtungen, Trim und IMU-Achsen im ESP32-Sketch eintragen

@@ -42,8 +42,10 @@ python export_esp32.py      # schreibt esp32/hexapod_runner/hexapod_policy.c/.h 
 ```
 
 Dann `esp32/hexapod_runner/hexapod_runner.ino` in der Arduino IDE öffnen (Board: ESP32S3 Dev Module,
-Bibliothek „Adafruit PWM Servo Driver Library“). Vorher die mit `>>>` markierten Stellen anpassen:
-PCA9685-Kanäle, Drehrichtungen, Trim, IMU-Achsen. Ersten Test immer aufgebockt mit `s` (nur stehen).
+Bibliothek „Adafruit PWM Servo Driver Library“). Pins, I2C-Adressen und Kanäle passen zur Platine Rev A.
+Vorher die mit `>>>` markierten Stellen anpassen: Drehrichtungen, Trim, IMU-Achsen.
+Beim Aufstecken der Hörner stehen alle Servos auf 1500 µs: Coxa und Femur gerade raus, Tibia um 80° nach
+unten abgewinkelt (`SERVO_ZERO` in `config.py`). Ersten Test immer aufgebockt mit `s` (nur stehen).
 Befehle über den seriellen Monitor: `w 0.2 0 0` (vorwärts), `w 0 0 0.5` (drehen), `s`, `x` (Servos aus).
 
 ## Was steckt drin

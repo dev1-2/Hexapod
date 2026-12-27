@@ -102,6 +102,8 @@ void hexapod_policy_run(const float *obs, float *act) {
         f.write(carr("ACTION_SCALE", C.per_joint(C.ACTION_SCALE)))
         f.write(carr("JOINT_MIN", C.per_joint(C.JOINT_MIN)))
         f.write(carr("JOINT_MAX", C.per_joint(C.JOINT_MAX)))
+        f.write("// Gelenkwinkel bei SERVO_CENTER_US\n")
+        f.write(carr("SERVO_ZERO", C.per_joint(C.SERVO_ZERO)))
         f.write(f"static const float CMD_MAX[3] = {{{C.CMD_VX[1]}f, {C.CMD_VY[1]}f, {C.CMD_WZ[1]}f}};\n")
         f.write(f"static const float CMD_MIN[3] = {{{C.CMD_VX[0]}f, {C.CMD_VY[0]}f, {C.CMD_WZ[0]}f}};\n")
     return sizes
